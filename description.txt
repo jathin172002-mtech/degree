@@ -1,0 +1,21 @@
+		Project: Travel Destination Showcase
+
+-> This project presents a neatly designed webpage that highlights a single travel    destination in a simple, appealing layout.
+
+-> 
+Basic HTML elements like headings, images, text, and buttons are used to display the    destination’s details clearly.
+
+
+-> CSS adds visual style through colors, spacing, borders, and hover effects to make the    page look modern.
+
+
+-> The page includes a short description, the best time to visit, and a “Book Now”    call-to-action for a realistic touch.
+
+
+-> It helps beginners learn how to structure a webpage and style each section properly    using basic CSS.
+
+
+-> The project is easy to understand and perfect for first-year students learning HTML &    CSS.
+
+
+-> It can be expanded later with multiple destinations, a gallery, or animations.
